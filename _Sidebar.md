@@ -1,11 +1,14 @@
 **[Home](Home)**
 
+**Three Pillars (CIA)**
+- [Privacy Architecture](Privacy-Architecture) — *Confidentiality*
+- [Provenance and Auditability](Provenance-and-Auditability) — *Integrity*
+- [Availability and Denial of Access](Availability-and-Denial-of-Access) — *Availability*
+
 **Topics**
 - [User Data Sovereignty](User-Data-Sovereignty)
-- [Privacy Architecture](Privacy-Architecture)
 - [Threat Model](Threat-Model)
 - [Defense in Depth](Defense-in-Depth)
-- [Provenance and Auditability](Provenance-and-Auditability)
 - [Connection to sentinel-rfc](Connection-to-sentinel-rfc)
 - [Known Limitations](Known-Limitations)
 
