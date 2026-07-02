@@ -9,6 +9,7 @@
 - [User Data Sovereignty](User-Data-Sovereignty)
 - [Threat Model](Threat-Model)
 - [Defense in Depth](Defense-in-Depth)
+- [OWASP Top 10 Applicability](OWASP-Top-10-Applicability)
 - [Connection to sentinel-rfc](Connection-to-sentinel-rfc)
 - [Known Limitations](Known-Limitations)
 
